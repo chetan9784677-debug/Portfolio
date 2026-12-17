@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chetan Singh — Graphic Designer Portfolio</title>
+  <meta name="claude:search" content="Personal portfolio website of a graphic designer, with animated dark hero and lime accents. Visitors scroll through logo designs, a brand identity case study, social media posts, packaging and print work, and can open any design in a lightbox. Also called a designer portfolio or creative showcase site." />
+  <meta name="description" content="Portfolio of Chetan Singh, graphic designer: logo design, branding, social media, packaging and print media." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,700;1,500&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ LOADER ============ -->
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+    <div class="loader-text">
+      <span>C</span><span>H</span><span>E</span><span>T</span><span>A</span><span>N</span>
+    </div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+
+  <!-- custom cursor + scroll progress -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="progress" id="progress"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">CS<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#logos">Logos</a>
+      <a href="#branding">Branding</a>
+      <a href="#social">Social</a>
+      <a href="#packaging">Packaging</a>
+      <a href="#print">Print</a>
+      <a href="#contact" class="nav-cta">Let's Talk</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <canvas id="particles"></canvas>
+    <div class="hero-lines"><i></i><i></i><i></i></div>
+    <div class="dots dots-tl"></div>
+    <div class="dots dots-br"></div>
+
+    <div class="hero-inner">
+      <p class="hero-hello">Hello, I'm <strong>Chetan Singh</strong></p>
+      <h1 class="hero-title" aria-label="Portfolio">
+        <span class="ch">P</span><span class="ch">O</span><span class="ch">R</span><span class="ch">T</span><span class="ch">F</span><span class="ch ring-o"><b></b></span><span class="ch">L</span><span class="ch">I</span><span class="ch">O</span>
+      </h1>
+      <div class="hero-divider"><i></i><em>▼</em><i></i></div>
+      <p class="hero-role"><span id="typed"></span><span class="caret">|</span></p>
+      <div class="hero-btns">
+        <a href="#logos" class="btn btn-lime magnetic">View My Work</a>
+        <a href="#contact" class="btn btn-ghost magnetic">Hire Me</a>
+      </div>
+    </div>
+
+    <div class="float-tool ft-ps">Ps</div>
+    <div class="float-tool ft-ai">Ai</div>
+    <div class="float-tool ft-fg">Fg</div>
+    <div class="float-tool ft-pr">Pr</div>
+
+    <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Logo Design</span><i>✦</i><span>Branding</span><i>✦</i><span>Social Media</span><i>✦</i><span>Packaging</span><i>✦</i><span>Print Media</span><i>✦</i><span>UI Design</span><i>✦</i><span>Video Editing</span><i>✦</i>
+      <span>Logo Design</span><i>✦</i><span>Branding</span><i>✦</i><span>Social Media</span><i>✦</i><span>Packaging</span><i>✦</i><span>Print Media</span><i>✦</i><span>UI Design</span><i>✦</i><span>Video Editing</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about light" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2 class="reveal up">HELLO!</h2>
+        <h3 class="reveal up d1">I am Chetan Singh.</h3>
+        <p class="reveal up d2">
+          Creative and passionate Graphic Designer skilled in social media design, branding, marketing creatives,
+          logo design, promotional materials, and visual content creation. I develop engaging designs for
+          different brands and marketing campaigns.
+        </p>
+        <p class="reveal up d3">
+          I have a strong understanding of colours, typography, layouts, and brand consistency. I always focus on creating attractive,
+          meaningful, and audience-friendly designs that effectively communicate the brand's message. I am continuously
+          improving my creative and technical skills.
+        </p>
+
+        <div class="stats reveal up d3">
+          <div class="stat"><b class="count" data-to="18">0</b><sup>+</sup><span>Social Posts</span></div>
+          <div class="stat"><b class="count" data-to="12">0</b><sup>+</sup><span>Logos Designed</span></div>
+          <div class="stat"><b class="count" data-to="50">0</b><sup>+</sup><span>Creatives Delivered</span></div>
+        </div>
+      </div>
+
+      <div class="about-photo reveal zoom">
+        <div class="photo-frame tilt">
+          <img src="assets/profile.jpg" alt="Chetan Singh" />
+          <span class="photo-badge">Graphic Designer</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <div class="container skills">
+      <h3 class="skills-title reveal up">Tools &amp; Skills</h3>
+      <div class="skill-grid">
+        <div class="skill reveal up"><div class="skill-head"><span class="tool-ico ps">Ps</span>Photoshop<em>95%</em></div><div class="bar"><i data-w="95"></i></div></div>
+        <div class="skill reveal up d1"><div class="skill-head"><span class="tool-ico ai">Ai</span>Illustrator<em>90%</em></div><div class="bar"><i data-w="90"></i></div></div>
+        <div class="skill reveal up d2"><div class="skill-head"><span class="tool-ico cv">Cv</span>Canva<em>95%</em></div><div class="bar"><i data-w="95"></i></div></div>
+        <div class="skill reveal up"><div class="skill-head"><span class="tool-ico fg">Fg</span>Figma / UI Design<em>80%</em></div><div class="bar"><i data-w="80"></i></div></div>
+        <div class="skill reveal up d1"><div class="skill-head"><span class="tool-ico pr">Pr</span>Premiere Pro<em>80%</em></div><div class="bar"><i data-w="80"></i></div></div>
+        <div class="skill reveal up d2"><div class="skill-head"><span class="tool-ico ty">Aa</span>Typography &amp; Layout<em>90%</em></div><div class="bar"><i data-w="90"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTENTS / SERVICES ============ -->
+  <section class="contents light" id="contents">
+    <div class="container">
+      <h2 class="toc-title reveal up"><span>Table of</span>Contents</h2>
+      <div class="sel-box toc-box reveal zoom">
+        <i class="h tl"></i><i class="h tm"></i><i class="h tr"></i><i class="h ml"></i><i class="h mr"></i><i class="h bl"></i><i class="h bm"></i><i class="h br"></i>
+        <a href="#logos" class="toc-item"><b>01</b><strong>Logo</strong><span>Folio</span></a>
+        <a href="#branding" class="toc-item"><b>02</b><strong>Branding</strong><span>Design</span></a>
+        <a href="#social" class="toc-item"><b>03</b><strong>Social Media</strong><span>Post</span></a>
+        <a href="#packaging" class="toc-item"><b>04</b><strong>Packaging</strong><span>Design</span></a>
+        <a href="#print" class="toc-item"><b>05</b><strong>Print Media</strong><span>Design</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOGO FOLIO ============ -->
+  <section class="banner" id="logos">
+    <div class="sel-box banner-box reveal zoom">
+      <i class="h tl"></i><i class="h tm"></i><i class="h tr"></i><i class="h ml"></i><i class="h mr"></i><i class="h bl"></i><i class="h bm"></i><i class="h br"></i>
+      <h2 class="banner-title" data-text="Logo Folio">Logo Folio</h2>
+    </div>
+    <p class="banner-sub reveal up d2">My logofolio highlights custom logos I design to align with clients' visions.</p>
+  </section>
+
+  <section class="light pad">
+    <div class="container logo-grid">
+      <figure class="logo-card reveal pop"><img src="assets/logo-sai-heart.jpg" loading="lazy" alt="Sai Heart Hospital logo" /></figure>
+      <figure class="logo-card reveal pop d1"><img src="assets/logo-heuposs.jpg" loading="lazy" alt="Heuposs logo" /></figure>
+      <figure class="logo-card reveal pop d2"><img src="assets/logo-akiram.jpg" loading="lazy" alt="Akiram logo" /></figure>
+      <figure class="logo-card reveal pop d3"><img src="assets/logo-barbent.jpg" loading="lazy" alt="Barbent logo" /></figure>
+      <figure class="logo-card reveal pop"><img src="assets/logo-ourvita.jpg" loading="lazy" alt="Ourvita logo" /></figure>
+      <figure class="logo-card reveal pop d1"><img src="assets/logo-cryst.jpg" loading="lazy" alt="Cryst Hotels &amp; Resorts logo" /></figure>
+      <figure class="logo-card reveal pop d2"><img src="assets/logo-alexan.jpg" loading="lazy" alt="Alexan logo" /></figure>
+      <figure class="logo-card reveal pop d3"><img src="assets/logo-western.jpg" loading="lazy" alt="Western logo" /></figure>
+      <figure class="logo-card reveal pop"><img src="assets/logo-sunplus.jpg" loading="lazy" alt="Sunplus logo" /></figure>
+      <figure class="logo-card reveal pop d1"><img src="assets/logo-treslr.jpg" loading="lazy" alt="Treslr logo" /></figure>
+      <figure class="logo-card reveal pop d2"><img src="assets/logo-vinoma.jpg" loading="lazy" alt="Vinoma logo" /></figure>
+      <figure class="logo-card reveal pop d3"><img src="assets/logo-mystishy.jpg" loading="lazy" alt="Mystishy logo" /></figure>
+    </div>
+  </section>
+
+  <!-- ============ BRANDING ============ -->
+  <section class="banner" id="branding">
+    <div class="sel-box banner-box reveal zoom">
+      <i class="h tl"></i><i class="h tm"></i><i class="h tr"></i><i class="h ml"></i><i class="h mr"></i><i class="h bl"></i><i class="h bm"></i><i class="h br"></i>
+      <h2 class="banner-title" data-text="Branding">Branding</h2>
+    </div>
+    <p class="banner-sub reveal up d2">These brand identity projects create impactful visual marks of each brand's mission and goals.</p>
+  </section>
+
+  <section class="light pad">
+    <div class="container case">
+      <div class="case-info reveal left">
+        <span class="tag">Industry: Cosmetic</span>
+        <h3>Brand : <em>Ourvita</em></h3>
+        <p><strong>Ourvita</strong> is a premium natural cosmetics brand committed to delivering high-performance skincare and beauty
+          products powered by nature — crafting formulations that nourish, protect, and enhance the skin without compromising on purity
+          or sustainability.</p>
+        <h4>Key features</h4>
+        <ul class="chips">
+          <li>Target: Eco-conscious 18–45</li><li>Wordmark logo</li><li>Nature</li><li>Cosmetic brand</li>
+          <li>Eco-friendly</li><li>Botanical</li><li>Toxin free</li><li>Premium &amp; Safe</li>
+        </ul>
+        <div class="palette">
+          <span style="--c:#0EA94B" title="#0EA94B"></span>
+          <span style="--c:#00380D" title="#00380D"></span>
+          <span style="--c:#E6E8D6" title="#E6E8D6"></span>
+          <span style="--c:#4C3B30" title="#4C3B30"></span>
+        </div>
+      </div>
+      <figure class="case-img reveal right zoomable"><img src="assets/ourvita-board.jpg" loading="lazy" alt="Ourvita brand board" /></figure>
+    </div>
+
+    <div class="container">
+      <figure class="wide-img reveal up zoomable"><img src="assets/ourvita-wordmark.jpg" loading="lazy" alt="Ourvita wordmark logo breakdown" /></figure>
+      <h3 class="sub-head reveal up">Full <span>Branding</span></h3>
+      <figure class="wide-img reveal up zoomable"><img src="assets/ourvita-full.jpg" loading="lazy" alt="Ourvita stationery and digital branding" /></figure>
+    </div>
+  </section>
+
+  <!-- ============ SOCIAL MEDIA ============ -->
+  <section class="banner" id="social">
+    <div class="sel-box banner-box reveal zoom">
+      <i class="h tl"></i><i class="h tm"></i><i class="h tr"></i><i class="h ml"></i><i class="h mr"></i><i class="h bl"></i><i class="h bm"></i><i class="h br"></i>
+      <h2 class="banner-title" data-text="Social Media">Social Media</h2>
+    </div>
+    <p class="banner-sub reveal up d2">Visual content I crafted for social networks such as Instagram and Facebook.</p>
+  </section>
+
+  <section class="light pad">
+    <div class="container social-wrap">
+      <figure class="phone reveal left zoomable"><img src="assets/social-phone.jpg" loading="lazy" alt="Social media feed mockup" /></figure>
+      <div class="post-grid" id="postGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ PACKAGING ============ -->
+  <section class="banner" id="packaging">
+    <div class="sel-box banner-box reveal zoom">
+      <i class="h tl"></i><i class="h tm"></i><i class="h tr"></i><i class="h ml"></i><i class="h mr"></i><i class="h bl"></i><i class="h bm"></i><i class="h br"></i>
+      <h2 class="banner-title" data-text="Packaging">Packaging</h2>
+    </div>
+    <p class="banner-sub reveal up d2">Innovative, visually appealing product packaging that communicates brand identity and boosts customer engagement.</p>
+  </section>
+
+  <section class="light pad">
+    <div class="container">
+      <div class="bento">
+        <figure class="b-big reveal zoom zoomable"><img src="assets/pack-dates.jpg" loading="lazy" alt="Arabian Dates pouch" /></figure>
+        <figure class="reveal pop d1 zoomable"><img src="assets/pack-milkshake.jpg" loading="lazy" alt="Strawberry milkshake can" /></figure>
+        <figure class="reveal pop d2 zoomable"><img src="assets/pack-paneer.jpg" loading="lazy" alt="Paneer Tikka masala box" /></figure>
+        <figure class="reveal pop d2 zoomable"><img src="assets/pack-facewash.jpg" loading="lazy" alt="Face wash tube" /></figure>
+        <figure class="reveal pop d3 zoomable"><img src="assets/pack-cookie.jpg" loading="lazy" alt="Double chocolate cookie wrapper" /></figure>
+      </div>
+      <div class="bento rev">
+        <figure class="b-big reveal zoom zoomable"><img src="assets/pack-chips.jpg" loading="lazy" alt="Kerala banana chips pack" /></figure>
+        <figure class="reveal pop zoomable"><img src="assets/pack-icecream.jpg" loading="lazy" alt="Blueberry ice cream cup" /></figure>
+        <figure class="reveal pop d1 zoomable"><img src="assets/pack-chilli.jpg" loading="lazy" alt="Kashmiri red chilli powder pouch" /></figure>
+        <figure class="reveal pop d2 zoomable"><img src="assets/pack-ketchup.jpg" loading="lazy" alt="Tomato ketchup pouch" /></figure>
+        <figure class="reveal pop d3 zoomable"><img src="assets/pack-bulb.jpg" loading="lazy" alt="LED bulb box" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRINT MEDIA ============ -->
+  <section class="banner" id="print">
+    <div class="sel-box banner-box reveal zoom">
+      <i class="h tl"></i><i class="h tm"></i><i class="h tr"></i><i class="h ml"></i><i class="h mr"></i><i class="h bl"></i><i class="h bm"></i><i class="h br"></i>
+      <h2 class="banner-title" data-text="Print Media">Print Media</h2>
+    </div>
+    <p class="banner-sub reveal up d2">High-quality print designs I crafted to enhance offline brand presence.</p>
+  </section>
+
+  <section class="light pad">
+    <div class="container">
+      <h3 class="script-head reveal up">Brochure<span>Design</span></h3>
+      <figure class="wide-img reveal up zoomable"><img src="assets/brochure.jpg" loading="lazy" alt="Interior design brochure spreads" /></figure>
+
+      <h3 class="script-head reveal up">Bill Board<span>Design</span></h3>
+      <div class="billboards">
+        <figure class="bb-main reveal left zoomable"><img src="assets/billboard-main.jpg" loading="lazy" alt="Rameshwar City billboard" /></figure>
+        <figure class="reveal right zoomable"><img src="assets/billboard-2.jpg" loading="lazy" alt="Mangalam jewellery billboard" /></figure>
+        <figure class="reveal right d1 zoomable"><img src="assets/billboard-3.jpg" loading="lazy" alt="Gujarati FMCG billboard" /></figure>
+      </div>
+
+      <h3 class="script-head reveal up">Standee<span>Design</span></h3>
+      <figure class="wide-img reveal up zoomable"><img src="assets/standees.jpg" loading="lazy" alt="Roll-up standee designs" /></figure>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT / THANKS ============ -->
+  <section class="thanks" id="contact">
+    <div class="hero-lines"><i></i><i></i><i></i></div>
+    <div class="dots dots-tl"></div>
+    <p class="lets reveal up">Let's Work Together</p>
+    <h2 class="thanks-title reveal up d1">Thanks For<br /><span>Scrolling!</span></h2>
+    <p class="thanks-sub reveal up d2">Don't forget to hit the <b>LIKE BUTTON</b> below if you enjoyed my portfolio. I really appreciate it!</p>
+
+    <button class="like-btn reveal pop d3" id="likeBtn" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.6 2.1 4.5 6 4.5c2.3 0 3.7 1.3 4.6 2.6h.8C12.3 5.8 13.7 4.5 16 4.5c3.9 0 5.6 4.1 4 7.2C19.5 16.4 12 21 12 21z"/></svg>
+      <span id="likeLabel">Like</span>
+    </button>
+
+    <div class="contact-links reveal up d3" id="contactLinks"></div>
+
+    <div class="float-tool ft-ps">Ps</div>
+    <div class="float-tool ft-ai">Ai</div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Chetan Singh · Graphic Designer</p>
+    <a href="#home" class="to-top" aria-label="Back to top">↑</a>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <img id="lbImg" alt="" />
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

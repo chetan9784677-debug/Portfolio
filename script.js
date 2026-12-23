@@ -49,7 +49,7 @@ const postGrid = $("#postGrid");
 for (let n = 1; n <= 18; n++) {
   const f = document.createElement("figure");
   f.className = `post reveal pop d${n % 4}`;
-  f.innerHTML = `<img src="assets/post-${String(n).padStart(2, "0")}.jpg" alt="Social media post design ${n}" loading="lazy" />`;
+  f.innerHTML = `<img src="post-${String(n).padStart(2, "0")}.jpg" alt="Social media post design ${n}" loading="lazy" />`;
   f.addEventListener("dblclick", () => {
     f.classList.remove("liked"); void f.offsetWidth; f.classList.add("liked");
   });
